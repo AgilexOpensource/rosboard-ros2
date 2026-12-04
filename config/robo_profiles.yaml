@@ -45,7 +45,7 @@ devices:
         label: {zh-CN: lookie_neo, en: lookie_neo}
         # 消息关节名 → URDF 关节名。未列出的关节按消息原名使用，数值沿用消息弧度。
         # &fold_joints 是 YAML 锚点，只供下方 *fold_joints 复用；解析后锚点名丢弃，不会进入代码。
-        joint_map: &fold_joints
+        joint_map: &torso_joints
           # 左边是 JointState.name，右边是 URDF 关节名。
           l_joint1: l_arm_joint1
           l_joint2: l_arm_joint2
@@ -80,7 +80,7 @@ devices:
             # modelRoot 已是该包所在目录时，右边写 .，urdf 写 urdf/文件名.urdf。
             packages: {lookie_description: .}
   # 升降柱低配,Revo2
-  lookie__pf-lookie_trio_r01__ee-revo2std_r01:
+  lookie__pf-lookie_neo_r01__ee-revo2std_r01:
     actions: []
     models:
       - id: lookie_neo
@@ -88,7 +88,7 @@ devices:
         topic: /neo/driver/feedback/joint_states
         msg_type: sensor_msgs/msg/JointState
         label: {zh-CN: lookie_neo, en: lookie_neo}
-        joint_map: *fold_joints
+        joint_map: *torso_joints
         resources:
           robot: 
             urdf: urdf/lookie__pf-lookie_neo_r01__ee-revo2std_r01_glb.urdf
@@ -102,7 +102,7 @@ devices:
         topic: /trio/driver/feedback/joint_states
         msg_type: sensor_msgs/msg/JointState
         label: {zh-CN: lookie_trio, en: lookie_trio}
-        joint_map: *fold_joints
+        joint_map: *torso_joints
         resources:
           robot: 
             urdf: urdf/lookie__pf-lookie_trio_r01__ee-revo2std_r01_glb.urdf
@@ -116,7 +116,7 @@ devices:
         topic: /trio/driver/feedback/joint_states
         msg_type: sensor_msgs/msg/JointState
         label: {zh-CN: lookie_trio, en: lookie_trio}
-        joint_map: *fold_joints
+        joint_map: *torso_joints
         resources:
           robot: 
             urdf: urdf/lookie__pf-lookie_trio_r01__ee-agx_gripper_r01_glb.urdf
