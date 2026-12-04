@@ -126,7 +126,7 @@ devices:
       - {id: stop_teleop_ac, label: {zh-CN: 遥操进程关闭, en: Stop Teleop}, handler: ros_launch, confirm: true, launch_id: start_teleop, operation: stop, ignore_launch_status: true}
       - {id: home_ac, label: {zh-CN: 回零, en: Home}, handler: ros_launch, confirm: true, launch_id: home, operation: start, ignore_launch_status: true}
       - {id: home_cancel_ac, label: {zh-CN: 取消回零, en: Cancel Home}, handler: ros_launch, confirm: true, launch_id: home_cancel, operation: start, ignore_launch_status: true}
-      - {id: head_imu_reset_yaw_ac, label: {zh-CN: 头部IMU重置YAW, en: Cancel Home}, handler: ros_launch, confirm: true, launch_id: reset_head_imu_yaw, operation: start, ignore_launch_status: true}
+      - {id: head_imu_reset_yaw_ac, label: {zh-CN: 头部 IMU 重置 YAW, en: Reset Head IMU Yaw}, handler: ros_launch, confirm: true, launch_id: reset_head_imu_yaw, operation: start, ignore_launch_status: true}
       - {id: paused_control_ac, label: {zh-CN: 暂停控制, en: Pause Control}, handler: ros_launch, confirm: true, launch_id: paused_control, operation: start, ignore_launch_status: true}
       - {id: restore_control_ac, label: {zh-CN: 恢复控制, en: Restore Control}, handler: ros_launch, confirm: true, launch_id: restore_control, operation: start, ignore_launch_status: true}
       - {id: enable_head_ac, label: {zh-CN: 使能头部, en: Enable Head}, handler: ros_launch, confirm: true, launch_id: enable_head, operation: start, ignore_launch_status: true}
