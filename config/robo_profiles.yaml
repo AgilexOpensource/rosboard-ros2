@@ -44,7 +44,7 @@ devices:
         msg_type: sensor_msgs/msg/JointState
         label: {zh-CN: lookie_neo, en: lookie_neo}
         # 消息关节名 → URDF 关节名。未列出的关节按消息原名使用，数值沿用消息弧度。
-        # &fold_joints 是 YAML 锚点，只供下方 *fold_joints 复用；解析后锚点名丢弃，不会进入代码。
+        # &torso_joints 是 YAML 锚点，只供下方 *torso_joints 复用；解析后锚点名丢弃，不会进入代码。
         joint_map: &torso_joints
           # 左边是 JointState.name，右边是 URDF 关节名。
           l_joint1: l_arm_joint1
@@ -62,10 +62,10 @@ devices:
           r_joint6: r_arm_joint6
           r_joint7: r_arm_joint7
           # A/B：消息里的 fold_joint 对应模型中的旋转躯干 torso_joint。
-          fold_joint1: torso_joint1
-          fold_joint2: torso_joint2
-          fold_joint3: torso_joint3
-          fold_joint4: torso_joint4
+          torso_joint1: torso_joint1
+          torso_joint2: torso_joint2
+          torso_joint3: torso_joint3
+          torso_joint4: torso_joint4
         # 这台模型要加载的资源表。键是角色名，值是该角色的 URDF 和包目录。
         # joint-state 要求键正好是 robot。整份配置经 /collect/config 传到浏览器。
         resources:
