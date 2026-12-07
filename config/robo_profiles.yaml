@@ -40,7 +40,7 @@ devices:
     models:
       - id: lookie_neo
         viewer: joint-state
-        topic: /neo/driver/feedback/joint_states
+        topic: /lookie/driver/feedback/joint_states
         msg_type: sensor_msgs/msg/JointState
         label: {zh-CN: lookie_neo, en: lookie_neo}
         # 消息关节名 → URDF 关节名。未列出的关节按消息原名使用，数值沿用消息弧度。
@@ -83,7 +83,7 @@ devices:
     models:
       - id: lookie_neo
         viewer: joint-state
-        topic: /neo/driver/feedback/joint_states
+        topic: /lookie/driver/feedback/joint_states
         msg_type: sensor_msgs/msg/JointState
         label: {zh-CN: lookie_neo, en: lookie_neo}
         joint_map: *torso_joints
@@ -100,7 +100,7 @@ devices:
     models:
       - id: lookie_trio
         viewer: joint-state
-        topic: /trio/driver/feedback/joint_states
+        topic: /lookie/driver/feedback/joint_states
         msg_type: sensor_msgs/msg/JointState
         label: {zh-CN: lookie_trio, en: lookie_trio}
         joint_map: *torso_joints
@@ -140,7 +140,7 @@ devices:
     models:
       - id: lookie_trio
         viewer: joint-state
-        topic: /trio/driver/feedback/joint_states
+        topic: /lookie/driver/feedback/joint_states
         msg_type: sensor_msgs/msg/JointState
         label: {zh-CN: lookie_trio, en: lookie_trio}
         joint_map: *torso_joints
